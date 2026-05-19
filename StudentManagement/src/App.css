@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar
+{
+    background-color: #ffffff;   
+    color: #823702;
+    padding: 10px 0px;
+}
+
+.navbar nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.navtext{
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    background: linear-gradient(to bottom, #ff9900, #f9a916); 
+    padding: 10px 20px;
+    border-radius: 10%;
+    color:#ffffff ;
+}
+
+.navtext:hover{
+    background: #ffffff;
+    outline: auto;
+    color:#ff9900 ;
+}
+
+.foot{
+    position: fixed;
+    bottom: 0;
+
+    width: 100%;
+
+    background-color: #fff6eb;
+    color: rgb(107, 61, 0);
+
+    text-align: center;
+
+    padding: 5px 0;
+}
+
+.foot p{
+    margin: 0;
+}
+
+
